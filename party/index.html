@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -83,6 +84,13 @@ button{font-family:inherit;cursor:pointer}
 .dk .r{display:grid;grid-template-columns:62px 1fr;gap:10px}
 .dk .l{color:#B8C4BF}
 .dk .v{font-weight:700}
+.nm{width:100%;border-collapse:collapse;font-size:19px}
+.nm th{background:var(--sand);color:var(--sub);font-weight:500;padding:8px 4px;border:1px solid var(--line)}
+.nm td{padding:9px 6px;border:1px solid var(--line);font-weight:700;text-align:center}
+.nm td.no{width:2.4em;color:var(--sub);font-weight:500}
+.wide{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.tags{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tags img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block}
 </style>
 
 <div class="hint">눌러서 열어 보세요</div>
@@ -137,8 +145,12 @@ button{font-family:inherit;cursor:pointer}
 <section class="acc">
   <button type="button" aria-expanded="false" aria-controls="pm"><span>참석자 명단</span><span class="pm" aria-hidden="true">+</span></button>
   <div class="body" id="pm" hidden>
-    <img src="poster.jpg" alt="참석 명단 20명" style="width:100%;display:block;border-radius:10px">
-    <img src="nametags.jpg" alt="이름표 20장" style="width:100%;display:block;border-radius:10px">
+    <div class="note" style="color:var(--ink);font-weight:700">총 20명 · 가나다순</div>
+    <table class="nm"><thead><tr><th>번호</th><th>이름</th><th>번호</th><th>이름</th></tr></thead><tbody><tr><td class="no">1</td><td>골저스</td><td class="no">11</td><td>소나기</td></tr><tr><td class="no">2</td><td>광주니</td><td class="no">12</td><td>수진</td></tr><tr><td class="no">3</td><td>김짱</td><td class="no">13</td><td>스터닝</td></tr><tr><td class="no">4</td><td>네오</td><td class="no">14</td><td>아티튜드</td></tr><tr><td class="no">5</td><td>도도녀</td><td class="no">15</td><td>앞산나무</td></tr><tr><td class="no">6</td><td>독서천재</td><td class="no">16</td><td>엘리</td></tr><tr><td class="no">7</td><td>로이</td><td class="no">17</td><td>유리</td></tr><tr><td class="no">8</td><td>모카</td><td class="no">18</td><td>이키가이</td></tr><tr><td class="no">9</td><td>브리</td><td class="no">19</td><td>찬란한오후</td></tr><tr><td class="no">10</td><td>빈집</td><td class="no">20</td><td>피엔자</td></tr></tbody></table>
+    <img class="wide" src="poster.jpg" alt="참석 명단 20명">
+    <div class="note">이름표</div>
+    <img class="wide" src="img/group.jpg" alt="이름표 전체 사진" loading="lazy">
+    <div class="tags"><img src="img/t_03.jpg" alt="골저스 이름표" loading="lazy"><img src="img/t_04.jpg" alt="광주니 이름표" loading="lazy"><img src="img/t_02.jpg" alt="김짱 이름표" loading="lazy"><img src="img/t_01.jpg" alt="네오 이름표" loading="lazy"><img src="img/t_00.jpg" alt="도도녀 이름표" loading="lazy"><img src="img/t_09.jpg" alt="독서천재 이름표" loading="lazy"><img src="img/t_08.jpg" alt="로이 이름표" loading="lazy"><img src="img/t_07.jpg" alt="모카 이름표" loading="lazy"><img src="img/t_05.jpg" alt="브리 이름표" loading="lazy"><img src="img/t_14.jpg" alt="빈집 이름표" loading="lazy"><img src="img/t_13.jpg" alt="소나기 이름표" loading="lazy"><img src="img/t_18.jpg" alt="수진 이름표" loading="lazy"><img src="img/t_12.jpg" alt="스터닝 이름표" loading="lazy"><img src="img/t_06.jpg" alt="아티튜드 이름표" loading="lazy"><img src="img/t_11.jpg" alt="앞산나무 이름표" loading="lazy"><img src="img/t_17.jpg" alt="엘리 이름표" loading="lazy"><img src="img/t_10.jpg" alt="유리 이름표" loading="lazy"><img src="img/t_19.jpg" alt="이키가이 이름표" loading="lazy"><img src="img/t_16.jpg" alt="찬란한오후 이름표" loading="lazy"><img src="img/t_15.jpg" alt="피엔자 이름표" loading="lazy"></div>
   </div>
 </section>
 
@@ -234,6 +246,8 @@ button{font-family:inherit;cursor:pointer}
   }catch(e){}
 })();
 </script>
-<script>(function(){var v='8efc8d897d';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(n){n=n.trim();if(n&&n!==v&&location.search!=='?v='+n)location.replace(location.pathname+'?v='+n)}).catch(function(){})})();</script>
+<script>(function(){var v='ca3a957bd6';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():v}).then(function(n){n=n.trim();if(n</body></body>n!==v</body></body>location.search!=='?v='+n)location.replace(location.pathname+'?v='+n)}).catch(function(){})})();</script>
 </body>
 </html>
+
+</body></html>
